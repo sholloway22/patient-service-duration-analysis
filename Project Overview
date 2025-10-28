@@ -1,0 +1,41 @@
+This Excel project demonstrates how to calculate and analyze service duration in a healthcare environment.
+It focuses on deriving time spent per patient, validating formatting accuracy, and summarizing insights using Pivot Tables.
+
+🏥 Project Overview
+The workbook models real-world hospital operations where time tracking matters for efficiency and billing.
+It simulates how to calculate, clean, and analyze service time data across multiple departments.
+
+Key transformations include:
+Calculating Time Spent (Minutes) using the formula: (End Time - Start Time) * 1440
+Correcting data formatting to ensure accurate time calculations
+Building Pivot Tables for summaries per patient and per department
+Generating metrics for Total, Average, Minimum, and Maximum service durations
+
+⚙️ Features
+Automatic calculation of service time in minutes
+Built-in formatting adjustments for accurate decimal representation
+Pivot Table reports for patient-level and department-level analytics
+Visualization of average and maximum time spent per department
+Dataset designed to encourage exploratory data analysis and learning
+
+🧠 Skills Demonstrated
+Excel | Time Calculations | Pivot Tables | Data Validation | Healthcare Operations Analytics
+
+💡 Why It Matters
+Efficient healthcare operations rely on tracking and optimizing service time.
+This project illustrates how Excel can serve as a powerful analytical tool to monitor patient flow, identify department bottlenecks, and improve care delivery timelines.
+
+
+🗂️ Data Dictionary
+| **Column Name**          | **Description**                               | **Example Value** |
+| ------------------------ | --------------------------------------------- | ----------------- |
+| **Date**                 | Service date                                  | 10/18/2025        |
+| **Patient ID**           | Unique patient identifier                     | PID0001           |
+| **Department**           | Department where the service occurred         | Radiology         |
+| **Service Start Time**   | Time patient service began                    | 8:06 AM           |
+| **Service End Time**     | Time patient service ended                    | 8:27 AM           |
+| **Time Spent (Minutes)** | Duration calculated as `(End - Start) * 1440` | 21                |
+
+
+Created by: Shonda Holloway
+Repository: Patient Service Duration Analysis
